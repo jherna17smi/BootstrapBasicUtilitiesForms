@@ -1,0 +1,48 @@
+body {
+  font-family: Arial, Helvetica, sans-serif;
+  background-color: #f8f9fa;
+  color: #212529;
+}
+
+.hero-section {
+  min-height: 60vh;
+  background: linear-gradient(rgba(0, 0, 0, 0.55), rgba(0, 0, 0, 0.55)),
+    url("https://images.unsplash.com/photo-1498050108023-c5249f4df085?auto=format&fit=crop&w=1400&q=80")
+      center/cover no-repeat;
+  padding: 60px 20px;
+}
+
+.card {
+  border-radius: 14px;
+}
+
+.main-banner {
+  max-height: 500px;
+  object-fit: cover;
+}
+
+.profile-img {
+  width: 180px;
+  height: 180px;
+  object-fit: cover;
+  border: 5px solid #ffffff;
+}
+
+table {
+  background-color: #ffffff;
+}
+
+section {
+  scroll-margin-top: 90px;
+}
+
+@media (max-width: 768px) {
+  .hero-section {
+    min-height: 45vh;
+  }
+
+  .profile-img {
+    width: 140px;
+    height: 140px;
+  }
+}
